@@ -23,7 +23,8 @@ npm install
 
 ### Running the App
 
-```npm run dev
+```
+npm run dev
 
 ```
 
